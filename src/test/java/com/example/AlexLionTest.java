@@ -15,7 +15,7 @@ public class AlexLionTest {
     Feline feline;
 
     @Test
-    void getFriends_ShouldReturnListOfFriends() throws Exception{
+    void getFriendsShouldReturnListOfFriendsTest() throws Exception{
         // Average
         AlexLion alexLion = new AlexLion(feline);
 
@@ -27,7 +27,7 @@ public class AlexLionTest {
     }
 
     @Test
-    void getPlaceOfLiving_ShouldReturnZoo() throws Exception {
+    void getPlaceOfLivingShouldReturnZooTest() throws Exception {
         // Average
         AlexLion alexLion = new AlexLion(feline);
 
@@ -39,7 +39,7 @@ public class AlexLionTest {
     }
 
     @Test
-    void getKittens_ShouldReturnZero() throws Exception{
+    void getKittensShouldReturnZeroTest() throws Exception{
         // Average
         AlexLion alexLion = new AlexLion(feline);
 
@@ -51,7 +51,7 @@ public class AlexLionTest {
     }
 
     @Test
-    void doesHaveMane_ShouldReturnTrue_ForMaleLion() throws Exception {
+    void doesHaveManeShouldReturnTrueForMaleLionTest() throws Exception {
         // Average
         AlexLion alexLion = new AlexLion(feline);
 
@@ -63,7 +63,7 @@ public class AlexLionTest {
     }
 
     @Test
-    void getFood_ShouldReturnPredatorFoodList() throws Exception{
+    void getFoodShouldReturnPredatorFoodListTest() throws Exception{
         // Average
         AlexLion alexLion = new AlexLion(feline);
 

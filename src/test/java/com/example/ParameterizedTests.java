@@ -19,7 +19,7 @@ public class ParameterizedTests {
             "Самец, true",
             "Самка, false"
     })
-    void doesHaveMane_ShouldReturnSexAndMane(String sex, boolean expected) throws Exception {
+    void doesHaveManeShouldReturnSexAndManeTest(String sex, boolean expected) throws Exception {
         // Average
         Lion lion = new Lion(sex, feline);
 
@@ -37,7 +37,7 @@ public class ParameterizedTests {
             "2, 2",
             "0, 0"
     })
-    void getKittens_ReturnNumberOfKittens(int kittens, int expected) {
+    void getKittensReturnNumberOfKittensTest(int kittens, int expected) {
         // Average
         Feline feline = new Feline();
 

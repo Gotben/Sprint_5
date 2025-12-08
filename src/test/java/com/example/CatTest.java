@@ -16,7 +16,7 @@ import java.util.List;
         Feline feline;
 
         @Test
-        void getSound_ReturnSound() {
+        void getSoundReturnSoundTest() {
             // Average
             Cat cat = new Cat(feline);
 
@@ -25,7 +25,7 @@ import java.util.List;
         }
 
         @Test
-        void getFood_ReturnFood() throws Exception{
+        void getFoodReturnFoodTest() throws Exception{
             // Average
             Cat cat = new Cat(feline);
 

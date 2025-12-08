@@ -18,7 +18,7 @@ public class LionTest {
     Feline feline;
 
     @Test
-    void getKittens_ShouldReturnOne_WhenCalled() throws Exception {
+    void getKittensShouldReturnOneWhenCalledTest() throws Exception {
         // Соблюдаем паттерн автотестирования ААА (я его называю триплЭй)
         // Average - Подготовили данные
         Lion lion = new Lion("Самец", feline);
@@ -31,7 +31,7 @@ public class LionTest {
     }
 
     @Test
-    void getFood_ShouldReturnPredatorFoodList_WhenCalled() throws Exception {
+    void getFoodShouldReturnPredatorFoodListWhenCalledTest() throws Exception {
         // Average
         Lion lion = new Lion("Самец", feline);
 
@@ -43,7 +43,7 @@ public class LionTest {
     }
 
     @Test
-    void constructor_ShouldThrowException_WhenSexIsInvalid() {
+    void constructorShouldThrowExceptionWhenSexIsInvalidTest() {
         // Average
         String invalidSex = "КотоПёс";
 

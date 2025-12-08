@@ -13,7 +13,7 @@ import java.util.List;
 public class FelineTest {
 
     @Test
-    void eatMeat_ReturnFood() throws Exception {
+    void eatMeatReturnFoodTest() throws Exception {
         // Average
         Feline feline = new Feline();
 
@@ -22,7 +22,7 @@ public class FelineTest {
     }
 
     @Test
-    void getFamily_ReturnFiline() {
+    void getFamilyReturnFilineTest() {
         // Average
         Feline feline = new Feline();
 
@@ -33,7 +33,7 @@ public class FelineTest {
 
 
     @Test
-    void getKittens_ShouldReturnOne_WhenCalled() {
+    void getKittensShouldReturnOneWhenCalledTest() {
         Feline feline = new Feline();
         Assertions.assertEquals(1, feline.getKittens());
     }
